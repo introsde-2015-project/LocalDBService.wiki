@@ -146,7 +146,7 @@ Update person given as parameter
         </S:Envelope>
 
 
-**createPerson()** 
+**createPerson()**  
 Create person given as parameter
 
 * Parameter:
@@ -400,7 +400,8 @@ Remove measure by id
 
 ##Goals
 
-**readPersonGoals()**
+**readPersonGoals()**  
+Get all person goals
 
 * Parameters:  
  * int personId
@@ -440,7 +441,8 @@ Remove measure by id
             </S:Body>
         </S:Envelope>
     
-**readSingleGoal()**
+**readSingleGoal()**  
+Get single goal from person
 
 * Parameters:  
  * int personId
@@ -475,7 +477,8 @@ Remove measure by id
             </S:Body>
         </S:Envelope> 
 
-**createPersonGoal()**
+**createPersonGoal()**  
+Create new goal for person
 
 * Parameters:    
  * Goal goal
@@ -513,7 +516,8 @@ Remove measure by id
             </S:Body>
         </S:Envelope>
     
-**updatePersonGoal()**
+**updatePersonGoal()**  
+Update person goal
 
 * Parameters:    
  * int personId
@@ -552,7 +556,8 @@ Remove measure by id
             </S:Body>
         </S:Envelope>
     
-**removeGoal()**
+**removeGoal()**  
+Delete goal
 
 * Parameters:  
  * int personId
@@ -681,7 +686,8 @@ Get one timeline object
             </S:Body>
         </S:Envelope> 
 
-**createPersonTimeline()**
+**createPersonTimeline()**  
+Create new timeline object
 
 * Parameters:  
  * int personId
@@ -716,7 +722,8 @@ Get one timeline object
             </S:Body>
         </S:Envelope>
 
-**removeTimeline()**
+**removeTimeline()**  
+Delete timeline object
 
 * Parameters:  
  * int personId
