@@ -7,7 +7,7 @@ API endpoint: <https://localdb-introsde.herokuapp.com/ws/people?wsdl>
 **readPersonList()**  
 Gets all the persons
 
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -66,7 +66,7 @@ Get single person
 
 * Parameters:    
  * int personId  
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -110,7 +110,7 @@ Update person given as parameter
 * Parameters:  
  * Person person
  * int personId
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -151,7 +151,7 @@ Create person given as parameter
 
 * Parameter:
  * Person person
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -189,7 +189,7 @@ Delete person by given person id
 
 * Parameters:  
  * int personId
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -221,7 +221,7 @@ Gets the measure history of single measure from person
 * Parameters:  
  * int personId
  * String measureType
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -266,7 +266,7 @@ Gets the measure history of single measure from person
 **readMeasureTypes()**  
 Get all measure types
 
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -298,7 +298,7 @@ Get single measure from person
  * int personId
  * String measureType
  * int measureId
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -335,7 +335,7 @@ Create new measure for person
  * int personId
  * Measure measure
  * String measureType
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -373,7 +373,7 @@ Remove measure by id
 * Parameters:  
  * int personId
  * int measureId
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -405,7 +405,7 @@ Get all person goals
 
 * Parameters:  
  * int personId
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -440,6 +440,42 @@ Get all person goals
                 </ns2:readPersonGoalsResponse>
             </S:Body>
         </S:Envelope>
+
+**readPersonGoalsByMeasure()**  
+Get all person goals from specific measure
+
+* Parameters:  
+ * int personId
+ * String measureType
+* Sample input
+
+        <soap:Envelope
+        xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+        soap:encodingStyle="http://www.w3.org/2001/12/soap-encoding">
+          <soap:Body xmlns:m="http://soap.project.introsde/">
+          <m:readPersonGoalsByMeasure>
+              <personId>1</personId>
+              <measureType>steps</measureType>
+          </m:readPersonGoalsByMeasure>
+        </soap:Body>
+        </soap:Envelope> 
+
+* Sample output
+
+        <?xml version='1.0' encoding='UTF-8'?>
+        <S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
+            <S:Body>
+                <ns2:readPersonGoalsByMeasureResponse xmlns:ns2="http://soap.project.introsde/">
+                    <personMeasureGoals>
+                        <gid>2</gid>
+                        <measureName>steps</measureName>
+                        <goalName>Daily steps count:</goalName>
+                        <value>9000.0</value>
+                        <date>2016-01-01</date>
+                    </personMeasureGoals>
+                </ns2:readPersonGoalsByMeasureResponse>
+            </S:Body>
+        </S:Envelope>        
     
 **readSingleGoal()**  
 Get single goal from person
@@ -447,7 +483,7 @@ Get single goal from person
 * Parameters:  
  * int personId
  * int goalId
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -483,7 +519,7 @@ Create new goal for person
 * Parameters:    
  * Goal goal
  * int personId
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -523,7 +559,7 @@ Update person goal
  * int personId
  * Goal goal
  * int goalId
-* Input
+* Sample input
 
          <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -562,7 +598,7 @@ Delete goal
 * Parameters:  
  * int personId
  * int goalId
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -589,7 +625,7 @@ Delete goal
 **readGoalTypes()**  
 Read goal types
 
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -620,7 +656,7 @@ Get whole timeline of person
 
 * Parameters:  
  * int personId
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -658,7 +694,7 @@ Get one timeline object
 * Parameters:  
  * int personId
  * int timelineId
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -692,7 +728,7 @@ Create new timeline object
 * Parameters:  
  * int personId
  * Timeline tl
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -728,7 +764,7 @@ Delete timeline object
 * Parameters:  
  * int personId
  * int timelineId
-* Input
+* Sample input
 
         <soap:Envelope
         xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
