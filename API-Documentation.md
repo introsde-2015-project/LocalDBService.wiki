@@ -1,4 +1,4 @@
-#Local Database Service SOAP API
+#Local Database Service API (SOAP)
 
 API endpoint: <https://localdb-introsde.herokuapp.com/ws/people?wsdl>
 
